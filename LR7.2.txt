@@ -1,4 +1,4 @@
 int a = 4;
 int b = 2;
 
-int x = a/b
+int v = b*2/a;
